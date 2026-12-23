@@ -1,0 +1,14 @@
+In GitHub: Add file > Create new file. Type the path as the name, paste the contents, commit.
+
+settings.gradle.kts  ->  settings.gradle.kts
+gradle.properties  ->  gradle.properties
+build.gradle.kts  ->  app/build.gradle.kts
+AndroidManifest.xml  ->  app/src/main/AndroidManifest.xml
+Actions.kt  ->  app/src/main/java/com/jarvis/app/Actions.kt
+JarvisService.kt  ->  app/src/main/java/com/jarvis/app/JarvisService.kt
+MainActivity.kt  ->  app/src/main/java/com/jarvis/app/MainActivity.kt
+WakeWord.kt  ->  app/src/main/java/com/jarvis/app/WakeWord.kt
+index.js  ->  worker/index.js
+wrangler.toml  ->  worker/wrangler.toml
+README.md  ->  README.md
+build.yml  ->  .github/workflows/build.yml
