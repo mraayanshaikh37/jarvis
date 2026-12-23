@@ -5,13 +5,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Arrange files
+        run: |
+          P=app/src/main/java/com/jarvis/app
+          mkdir -p $P app/src/main/assets
+          mv *.kt $P/
+          mv AndroidManifest.xml app/src/main/
+          mv build.gradle.kts app/
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.9" }
-      - name: Download wake word models
+      - name: Wake word models
         run: |
-          mkdir -p app/src/main/assets
           for f in melspectrogram embedding_model hey_jarvis_v0.1; do
             curl -fL -o app/src/main/assets/$f.onnx https://github.com/dscripka/openWakeWord/releases/download/v0.5.1/$f.onnx
           done
